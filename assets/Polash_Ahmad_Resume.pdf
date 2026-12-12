@@ -1,0 +1,94 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3495 >>
+stream
+0.06 0.09 0.16 rg
+BT /F2 20 Tf 54 752 Td (Polash Ahmad) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 11 Tf 54 726.5 Td (Software Developer & Problem Solver) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9 Tf 54 710.0 Td (Dhaka, Bangladesh  |  polash@gmail.com  |  +880 1712-345678  |  github.com/polashahmad) Tj ET
+0.85 w 0.15 0.39 0.92 RG 54 689.5 m 558 689.5 l S
+0.15 0.39 0.92 rg
+BT /F2 11 Tf 54 673.5 Td (PROFESSIONAL SUMMARY) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 657.0 Td (Detail-oriented Software Developer with 3+ years of experience building responsive web applications,) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 642.0 Td (SaaS dashboards, and developer tools using HTML5, CSS3, Bootstrap 5, JavaScript, React, and Node.js.) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 627.0 Td (Focused on clean architecture, accessibility, and reliable software engineering.) Tj ET
+0.15 0.39 0.92 rg
+BT /F2 11 Tf 54 606.0 Td (TECHNICAL SKILLS) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 589.5 Td (Expertise:    HTML5 & Semantic Markup, CSS3 & Bootstrap 5, JavaScript \(ES6+\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 574.5 Td (Comfortable:  React.js, Node.js & Express, MySQL & MongoDB) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 559.5 Td (Familiar:     TypeScript, Python & Django, Docker & CI/CD) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 544.5 Td (Tools:        Git & GitHub, VS Code, Figma, Postman, Chrome DevTools) Tj ET
+0.15 0.39 0.92 rg
+BT /F2 11 Tf 54 523.5 Td (EXPERIENCE) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 10 Tf 54 507.0 Td (Junior Software Engineer  --  TechCraft Solutions Ltd.  \(Jan 2024 - Present\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 491.5 Td (- Built responsive SaaS dashboards and client portals using Bootstrap 5, HTML5, CSS3, and JavaScript.) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 476.5 Td (- Improved front-end page load performance by 35% through semantic markup and asset optimization.) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 461.5 Td (- Collaborated with design and backend teams to ship accessible features across 4 releases.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 10 Tf 54 442.5 Td (Frontend Developer Intern  --  CloudBridge Digital  \(Jun 2023 - Dec 2023\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 427.0 Td (- Converted Figma UI wireframes into responsive Bootstrap grid layouts across all viewports.) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 412.0 Td (- Integrated RESTful APIs and client-side form validation workflows for onboarding dashboards.) Tj ET
+0.15 0.39 0.92 rg
+BT /F2 11 Tf 54 391.0 Td (SELECTED PROJECTS) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 374.5 Td (- Nexus Analytics: Collaborative SaaS analytics dashboard with cohort retention and PDF/CSV exports.) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 359.5 Td (- CoinCanvas: Personal finance & multi-currency expense tracker with category budgets and goals.) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 344.5 Td (- Clarity AI: Developer documentation and pull-request intelligence workspace for engineering teams.) Tj ET
+0.15 0.39 0.92 rg
+BT /F2 11 Tf 54 323.5 Td (EDUCATION) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 10 Tf 54 307.0 Td (B.Sc. in Computer Science & Engineering  --  Daffodil International University \(2020 - 2024\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 291.5 Td (Department of CSE  |  CGPA: 3.82 / 4.00) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 10 Tf 54 273.5 Td (Higher Secondary Certificate \(Science\)  --  Notre Dame College, Dhaka \(2017 - 2019\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.5 Tf 54 258.0 Td (Science Group  |  GPA: 5.00 / 5.00) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3943
+%%EOF
